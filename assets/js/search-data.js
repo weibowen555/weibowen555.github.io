@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "This is a description of the page. You can modify it in &#39;_pages/cv.md&#39;. You can also change or remove the top pdf download button.",
+          description: "Education, research, and professional experience.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -397,7 +397,7 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-making-sense-of-llm-decisions-a-prototype-based-framework-for-explainable-classification-has-been-accepted-for-an-oral-presentation-at-aaai-2026",
           title: '🎉 Our paper “Making Sense of LLM Decisions: A Prototype-based Framework for Explainable...',
           description: "",
-          section: "News",},{id: "news-two-papers-accepted-to-acl-2026-vignette-socially-grounded-bias-evaluation-for-vision-language-models-as-an-oral-in-the-main-conference-and-context-aware-decoding-for-faithful-vision-language-generation-in-findings",
+          section: "News",},{id: "news-two-papers-accepted-to-acl-2026-vignette-socially-grounded-bias-evaluation-for-vision-language-models-as-an-oral-in-the-main-conference-and-inject-to-heal-alleviating-hallucination-in-lvlms-via-context-embedding-injection-in-findings",
           title: '🎉 Two papers accepted to ACL 2026! “VIGNETTE: Socially Grounded Bias Evaluation for...',
           description: "",
           section: "News",},{id: "news-our-paper-cose-confidence-orchestrated-self-evolution-for-effective-llm-reasoning-has-been-accepted-to-the-main-conference-at-emnlp-2026",
@@ -408,6 +408,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-our-paper-interpretable-classification-via-a-rule-network-with-selective-logical-operators-has-been-accepted-to-the-main-conference-at-wsdm-2027",
           title: '🎉 Our paper “Interpretable Classification via a Rule Network with Selective Logical Operators”...',
+          description: "",
+          section: "News",},{id: "news-hilt-our-paper-on-teaching-agents-to-avoid-unsafe-actions-was-accepted-at-iclr-2027",
+          title: 'HILT, our paper on teaching agents to avoid unsafe actions, was accepted at...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
@@ -480,7 +483,7 @@ ninja.data = [{
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
+          window.open("https://scholar.google.com/citations?user=dDtSkoEAAAAJ", "_blank");
         },
       },{
         id: 'social-custom_social',
