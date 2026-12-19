@@ -1,19 +1,35 @@
 ---
 ---
 {%- unless entry.abbr_note == 'Thesis' -%}
-  <article class="paper" id="{{ entry.home_id | default: entry.key | escape }}"{% if entry.selected == 'true' or entry.selected == true %} data-selected{% endif %}>
+  <article
+    class="paper"
+    id="{{ entry.home_id | default: entry.key | escape }}"
+    {% if entry.selected == 'true' or entry.selected == true %}
+      data-selected
+    {% endif %}
+  >
     <div class="venue">
-      {{ entry.abbr | escape }}{% if entry.abbr == 'arXiv' %} {{ entry.year }}{% endif %}
-      {% if entry.abbr_note %}<span>{{ entry.abbr_note | escape }}</span>{% endif %}
-      {% if entry.award_name %}<span>{{ entry.award_name | escape }}</span>{% endif %}
+      {{ entry.abbr | escape -}}
+      {%- if entry.abbr == 'arXiv' %} {{ entry.year }}{% endif %}
+      {% if entry.abbr_note -%}
+        <span>{{ entry.abbr_note | escape }}</span>
+      {%- endif %}
+      {% if entry.award_name -%}
+        <span>{{ entry.award_name | escape }}</span>
+      {%- endif %}
       {% for author in entry.author_array %}
-        {% if author.last contains '*' %}<span>* Equal contribution</span>{% break %}{% endif %}
+        {% if author.last contains '*' -%}
+          <span>* Equal contribution</span>{% break -%}
+        {%- endif %}
       {% endfor %}
     </div>
     <div>
       <h3>
-        {% if entry.url %}<a href="{{ entry.url | escape }}" target="_blank" rel="noopener">{{ entry.title }}</a>
-        {% else %}{{ entry.title }}{% endif %}
+        {% if entry.url -%}
+          <a href="{{ entry.url | escape }}" target="_blank" rel="noopener">{{ entry.title }}</a>
+        {% else -%}
+          {{- entry.title -}}
+        {%- endif %}
       </h3>
       <p class="byline">
         {%- for author in entry.author_array -%}
@@ -22,25 +38,47 @@
           {%- if author.first == 'Bowen' and family == 'Wei' -%}
             <strong>Bowen Wei</strong>
           {%- else -%}
-            {{ author.first | escape }} {{ family | escape }}
+            {{ author.first | escape }}
+            {{ family | escape }}
           {%- endif -%}
-          {%- if author.last contains '*' -%}<sup>*</sup>{%- endif -%}
+          {%- if author.last contains '*' -%}
+            <sup>*</sup>
+          {%- endif -%}
         {%- endfor -%}
       </p>
-      {% if entry.summary %}<p class="summary">{{ entry.summary | escape }}</p>{% endif %}
+      {% if entry.summary %}
+        <p class="summary">{{ entry.summary | escape }}</p>
+      {% endif %}
       <div class="links">
         {% if entry.url %}
-          <a href="{{ entry.url | escape }}" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Paper</a>
+          <a href="{{ entry.url | escape }}" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true">
+              <use href="#file"/>
+            </svg>
+            Paper</a
+          >
         {% endif %}
         {% if entry.code %}
-          <a href="{{ entry.code | escape }}" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Code</a>
+          <a href="{{ entry.code | escape }}" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true">
+              <use href="#github"/>
+            </svg>
+            Code</a
+          >
         {% endif %}
         {% if entry.website %}
           <a href="{{ entry.website | escape }}" target="_blank" rel="noopener">Project</a>
         {% endif %}
-        <button class="interactive cite" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        <button class="interactive cite" aria-haspopup="dialog">
+          <svg class="icon" aria-hidden="true">
+            <use href="#quote"/>
+          </svg>
+          BibTeX
+        </button>
       </div>
-      <template><pre>{{ entry.bibtex | hideCustomBibtex | escape }}</pre></template>
+      <template>
+        <pre>{{ entry.bibtex | hideCustomBibtex | escape }}</pre>
+      </template>
     </div>
   </article>
 {%- endunless -%}
