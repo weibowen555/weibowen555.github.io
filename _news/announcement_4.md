@@ -2,6 +2,7 @@
 layout: post
 date: 2026-08-24 12:00:00-0400
 inline: true
+home_text: "[COSE](#cose) was accepted to the main conference at **EMNLP 2026**."
 related_posts: false
 ---
 

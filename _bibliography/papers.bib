@@ -3,17 +3,25 @@
 
 @string{aps = {American Physical Society,}}
 
-@misc{wei2026hilt,
+@inproceedings{wei2026hilt,
+      home_id={hilt},
+      url={https://openreview.net/forum?id=fisfZ9r56Q},
+      summary={HILT locates the point where an agent starts pursuing an unsafe goal and teaches it a safer continuation. The trained agent needs no external verifier at inference.},
       title={{HILT}: Hazard-Informed Localized Teaching for Safer Language Models},
       abbr={ICLR 2027},
-      abbr_note={Under Review},
-      abbr_note_type={preprint},
+      abbr_note={Accepted},
+      abbr_note_type={main},
       author={Bowen Wei and Han Xie and Jianfeng He and Soumya Sanyal and Eti Rastogi and Yunyi Zhang and Zheng Qi and Jonathan Wu},
-      year={2026},
+      year={2027},
+      booktitle={International Conference on Learning Representations},
       selected={true},
 }
 
 @misc{wei2026clawsafety,
+      home_id={clawsafety},
+      summary={In 2,520 sandboxed trials, we tested how agents responded to instructions hidden in emails, web pages, and skill files. Injections in skill files had the highest success rate.},
+      code={https://github.com/weibowen555/ClawSafety},
+      website={https://weibowen555.github.io/ClawSafety/},
       title={ClawSafety: "Safe" LLMs, Unsafe Agents},
       abbr={arXiv},
       abbr_note={Preprint},
@@ -28,6 +36,8 @@
 }
 
 @inproceedings{wei2024neuralsymboliclogicalrule,
+      home_id={rns},
+      summary={RNS learns which logical operators to use at each neuron, turning a classifier’s decisions into compact rules.},
       title={Interpretable Classification via a Rule Network with Selective Logical Operators},
       abbr={WSDM 2027},
       abbr_note={Main},
@@ -40,12 +50,15 @@
       archivePrefix={arXiv},
       primaryClass={cs.LG},
       url={https://arxiv.org/abs/2408.11918},
-      selected={true},
       note={Main Conference acceptance rate: 15.8\% (277 / 1,756).},
       note_highlight={15.8\%},
+      selected={true},
 }
 
 @inproceedings{wei2026confidenceorchestratedselfevolution,
+      home_id={cose},
+      summary={One model writes problems, checks them, solves them, and judges its answers. COSE uses confidence to decide how much each answer should affect training and which problems to revisit.},
+      code={https://github.com/weibowen555/COSE_},
       title={{COSE}: Confidence-Orchestrated Self-Evolution for Effective {LLM} Reasoning},
       abbr={EMNLP 2026},
       abbr_note={Main},
@@ -58,15 +71,18 @@
       archivePrefix={arXiv},
       primaryClass={cs.AI},
       selected={true},
-      url={https://arxiv.org/abs/2605.28010},
+      url={https://aclanthology.org/2026.emnlp-main.2074/},
       note={Main Conference acceptance rate: 15.4\% (2,719 / 17,669).},
       note_highlight={15.4\%},
 }
 
 @inproceedings{wei2026lia,
+      home_id={lia},
+      summary={We trace each recommendation back to a set of logical rules and the user interactions that satisfied them.},
+      code={https://github.com/weibowen555/LIA},
       title={A Logical-Rule Autoencoder for Interpretable Recommendations},
       abbr={IEEE BigData 2026},
-      author={Bowen Wei* and Jinhao Pan* and Yuqing Zhou and Ziwei Zhu},
+      author={Jinhao Pan* and Bowen Wei* and Yuqing Zhou and Ziwei Zhu},
       year={2026},
       booktitle={Proceedings of the 2026 IEEE International Conference on Big Data},
       eprint={2604.04270},
@@ -79,6 +95,9 @@
 }
 
 @inproceedings{wei2026protosure,
+      home_id={protosure},
+      summary={ProtoSurE explains a language model’s classification by showing representative sentences that lead a smaller model to the same decision.},
+      code={https://github.com/weibowen555/ProtoSurE},
       title={Making Sense of LLM Decisions: A Prototype-based Framework for Explainable Classification},
       abbr={AAAI 2026},
       abbr_note={Oral},
@@ -90,7 +109,7 @@
       number={32},
       pages={26814--26822},
       doi={10.1609/aaai.v40i32.39892},
-      url={https://ojs.aaai.org/index.php/AAAI/article/view/39892},
+      url={https://doi.org/10.1609/aaai.v40i32.39892},
       selected={true},
       note={Overall acceptance rate: 17.6\% (4,167 / 23,680); oral presentation rate: 4.5\% of submissions (1,058 / 23,680).},
       note_highlight={17.6\%},
@@ -98,6 +117,9 @@
 }
 
 @inproceedings{wei-zhu-2025-protolens,
+    home_id={protolens},
+    summary={ProtoLens pairs the words that support a prediction with a matching example from the training data.},
+    code={https://github.com/weibowen555/ProtoLens},
     title = "{P}roto{L}ens: Advancing Prototype Learning for Fine-Grained Interpretability in Text Classification",
     abbr={ACL 2025},
     abbr_note={Main},
@@ -123,9 +145,13 @@
     abstract = "In this work, we propose ProtoLens, a novel prototype-based model that provides fine-grained, sub-sentence level interpretability for text classification. ProtoLens uses a Prototype-aware Span Extraction module to identify relevant text spans associated with learned prototypes and a Prototype Alignment mechanism to ensure prototypes are semantically meaningful throughout training. By aligning the prototype embeddings with human-understandable examples, ProtoLens provides interpretable predictions while maintaining competitive accuracy. Extensive experiments demonstrate that ProtoLens outperforms both prototype-based and non-interpretable baselines on multiple text classification benchmarks. Code and data are available at \url{https://github.com/weibowen555/ProtoLens}."
 }
 
-@misc{wei2025cortexcollaborativellmagents,
+@inproceedings{wei2025cortexcollaborativellmagents,
+      home_id={cortex},
+      summary={CORTEX routes each security alert to specialized agents that investigate the evidence and explain why the alert warrants action or can be dismissed.},
       title={CORTEX: Collaborative LLM Agents for High-Stakes Alert Triage},
-      abbr={NeurIPS LAW 2025},
+      abbr={NeurIPS 2025},
+      abbr_note={LAW Workshop},
+      booktitle={NeurIPS 2025 LAW Workshop},
       author={Bowen Wei and Yuan Shen Tay and Howard Liu and Jinhao Pan and Kun Luo and Ziwei Zhu and Chris Jordan},
       year={2025},
       eprint={2510.00311},
@@ -147,6 +173,7 @@ url={https://openreview.net/forum?id=p4X5ZrM2AY}
 }
 
 @inproceedings{raj2026vignette,
+      home_id={vignette},
       title={VIGNETTE: Socially Grounded Bias Evaluation for Vision-Language Models},
       author={Chahat Raj and Bowen Wei and Aylin Caliskan and Antonios Anastasopoulos and Ziwei Zhu},
       abbr={ACL 2026},
@@ -157,12 +184,13 @@ url={https://openreview.net/forum?id=p4X5ZrM2AY}
       publisher={Association for Computational Linguistics},
       award={Selected as an {SAC} Highlight at {ACL} 2026.},
       award_name={{SAC} Highlight},
-      selected={true},
-      url={https://arxiv.org/abs/2505.22897},
+      url={https://aclanthology.org/2026.acl-long.712/},
 }
 
 @inproceedings{fazli2026contextaware,
-      title={Context-Aware Decoding for Faithful Vision-Language Generation},
+      home_id={inject},
+      code={https://github.com/mehrdadfazli/CEI},
+      title={Inject to Heal: Alleviating hallucination in {LVLMs} via Context Embedding Injection},
       author={Mehrdad Fazli and Bowen Wei and Ziwei Zhu},
       abbr={ACL 2026},
       abbr_note={Findings},
@@ -173,11 +201,12 @@ url={https://openreview.net/forum?id=p4X5ZrM2AY}
       eprint={2601.05939},
       archivePrefix={arXiv},
       primaryClass={cs.CV},
-      selected={true},
-      url={https://arxiv.org/abs/2601.05939},
+      url={https://aclanthology.org/2026.findings-acl.2048/},
 }
 
 @misc{pan2026knowbias,
+      home_id={knowbias},
+      code={https://github.com/JP-25/KnowBias},
       title={Knowing Bias, Doing Better: Mitigating Social Bias in LLMs via Know-Bias Neuron Enhancement},
       abbr={ICML 2026},
       abbr_note={Main},
@@ -187,20 +216,19 @@ url={https://openreview.net/forum?id=p4X5ZrM2AY}
       eprint={2601.21864},
       archivePrefix={arXiv},
       primaryClass={cs.AI},
-      selected={true},
-      url={https://arxiv.org/abs/2601.21864},
+      url={https://proceedings.mlr.press/v306/pan26j.html},
 }
 
 @misc{fazli2025mitigatinghallucinationlargevisionlanguage,
+      home_id={caac},
       title={{CAAC}: Confidence-Aware Attention Calibration to Reduce Hallucinations in Large Vision-Language Models},
       abbr={WACV 2026},
       abbr_note={Main},
       abbr_note_type={main},
       author={Mehrdad Fazli and Bowen Wei and Ahmet Sari and Ziwei Zhu},
-      year={2025},
+      year={2026},
       eprint={2505.21472},
       archivePrefix={arXiv},
       primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2505.21472},
-      selected={true},
+      url={https://ieeexplore.ieee.org/abstract/document/11492278},
 }
