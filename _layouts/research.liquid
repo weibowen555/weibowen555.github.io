@@ -1,0 +1,133 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <title>Bowen Wei | Computer Science at George Mason University</title>
+  <meta name="description" content="Bowen Wei studies how language models learn from their own feedback, how to keep AI agents safe, and how to explain model decisions. Explore his papers, code, and CV.">
+  <meta name="author" content="Bowen Wei">
+  <meta name="theme-color" content="#fdfdfc">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/home/mark.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/home/style.css' | relative_url }}">
+  <script>
+    document.documentElement.classList.add('js')
+    try { if (localStorage.getItem('bw-theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+  </script>
+  <script src="{{ '/assets/home/site.js' | relative_url }}" defer></script>
+</head>
+<body>
+  <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.4"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5z" fill="currentColor" stroke-width="1.4"/><path d="M5 12.7V17q7 5 14 0v-4.3L12 16z" stroke="none" fill="currentColor"/><path d="M22.3 9.4V16" stroke-width="1.6"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.53-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.42.36.78 1.06.78 2.14v3.16c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M3.1 1.5h17.8c.88 0 1.6.72 1.6 1.6v17.8a1.6 1.6 0 0 1-1.6 1.6H3.1a1.6 1.6 0 0 1-1.6-1.6V3.1c0-.88.72-1.6 1.6-1.6ZM4.6 9.3v10h3.1v-10H4.6Zm1.56-5a1.82 1.82 0 1 0 .01 3.64 1.82 1.82 0 0 0-.01-3.64Zm3.65 5v10h3.1v-5c0-1.33.24-2.56 1.88-2.56 1.62 0 1.64 1.5 1.64 2.65v4.91h3.08v-5.53c0-2.7-.58-4.74-3.7-4.74-1.5 0-2.5.81-2.95 1.61h-.04V9.3Z"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8.5 12.5h7m-7 4h5"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14c-1 .48-2.13.75-3.33.75a8.24 8.24 0 0 1-8.23-8.21c0-1.2.26-2.33.7-3.33A9.04 9.04 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1.7v2.1M12 20.2v2.1M1.7 12h2.1m16.4 0h2.1M4.7 4.7l1.5 1.5m11.6 11.6 1.5 1.5m0-14.6-1.5 1.5M6.2 17.8l-1.5 1.5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="quote" viewBox="0 0 24 24"><path d="M8 5H6a2 2 0 0 0-2 2v3q0 2-2 2 2 0 2 2v3a2 2 0 0 0 2 2h2M16 5h2a2 2 0 0 1 2 2v3q0 2 2 2-2 0-2 2v3a2 2 0 0 1-2 2h-2"/></symbol>
+  </svg>
+  <a class="skip" href="#about">Skip to content</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="logo" href="#about" aria-label="Bowen Wei, home">
+        <svg viewBox="0 0 100 62" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M25 13C21 21 14 37 13 46M5 25C11 14 36 5 42 11C48 18 28 27 20 29C29 25 47 24 41 33C36 41 12 49 8 44C6 41 15 36 22 34" stroke-width="3.2"/>
+          <path d="M54 13C50 22 45 41 48 42C51 44 63 21 66 18C64 28 61 40 65 40C70 40 83 11 93 5" stroke-width="3.7"/>
+          <path d="M20 55Q41 45 86 43" stroke-width="2.2"/>
+        </svg>
+      </a>
+      <nav id="sections" aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+      </nav>
+      <div class="tools">
+        <a href="{{ '/assets/pdf/Bowen_Wei_CV.pdf' | relative_url }}" class="cv" target="_blank" rel="noopener" aria-label="View CV (PDF)"><svg class="icon"><use href="#file"/></svg>CV</a>
+        <button id="theme" class="icon-btn interactive" aria-label="Use dark theme" title="Use dark theme"><svg class="icon"><use href="#moon"/></svg></button>
+        <button id="toggle" class="icon-btn" aria-expanded="false" aria-controls="sections" aria-label="Open menu"><svg class="icon"><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" id="about" aria-labelledby="name">
+      <h1 id="name">Bowen <span>Wei<svg viewBox="0 0 161 17" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12Q62 -4 157 7Q162 9 156 10Q79 5 7 16Q-1 16 2 12Z"/><path d="M36 12C80 6 132 9 145 13C103 10 76 10 36 14Z"/></svg></span></h1>
+      <div class="intro">{{ content }}</div>
+      <div class="portrait">
+        <div class="photo">
+          <div class="crop"><img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" width="1279" height="1706" alt="Bowen Wei on Fifth Avenue in New York City" fetchpriority="high"></div>
+        </div>
+        <svg class="rays" viewBox="0 0 64 62" aria-hidden="true"><path d="M7 29Q11 16 14 4M23 37Q33 24 46 15M32 54Q47 48 58 47" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4.3"/></svg>
+        <svg class="flight" viewBox="0 0 195 108" aria-hidden="true">
+          <path d="M4 50C27 93 91 95 91 65C91 42 55 52 69 75C83 98 118 72 142 38" fill="none" stroke="currentColor" stroke-dasharray="4 6" stroke-linecap="round" stroke-width="2"/>
+          <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" fill="var(--paper)">
+            <path d="M126 23 190 4 168 60 152 40 141 49 143 31Z"/>
+            <path d="M143 31 190 4 149 36 141 49Z" fill="var(--wash)"/>
+            <path d="m149 36 7 9"/>
+          </g>
+        </svg>
+      </div>
+      <div class="social" aria-label="Contact and profiles">
+        <a href="mailto:{{ site.data.socials.email }}"><svg class="icon"><use href="#mail"/></svg>Email</a>
+        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener"><svg class="icon"><use href="#cap"/></svg>Google Scholar</a>
+        <a href="https://github.com/weibowen555" target="_blank" rel="noopener"><svg class="icon"><use href="#github"/></svg>GitHub</a>
+        <a href="https://www.linkedin.com/in/bowen-wei-9485a1192/" target="_blank" rel="noopener"><svg class="icon"><use href="#linkedin"/></svg>LinkedIn</a>
+      </div>
+    </section>
+    <section class="block" id="news" aria-labelledby="news-title">
+      <div class="section-head">
+        <h2 id="news-title">News</h2>
+        <button class="text-btn interactive" id="news-toggle" aria-expanded="false" aria-controls="older-news"><span>Show all</span><svg class="icon"><use href="#plus"/></svg></button>
+      </div>
+      {% assign updates = site.news | sort: 'date' | reverse %}
+      <ol class="news-list">
+        {% for item in updates limit:4 %}
+          {% include home_news.liquid item=item %}
+        {% endfor %}
+      </ol>
+      <ol class="news-list" id="older-news" start="5">
+        {% for item in updates offset:4 %}
+          {% include home_news.liquid item=item %}
+        {% endfor %}
+      </ol>
+    </section>
+    <section class="block" id="publications" aria-labelledby="pub-title">
+      <div class="section-head">
+        <h2 id="pub-title">Publications</h2>
+        <div role="group" class="switch interactive" aria-label="Publications to display">
+          <button aria-pressed="true" data-list="selected">Selected</button>
+          <button aria-pressed="false" data-list="all">All papers</button>
+        </div>
+      </div>
+      <div id="papers">
+        {% bibliography --group_by none --template home_paper %}
+      </div>
+    </section>
+    <section class="block" id="experience" aria-labelledby="exp-title">
+      <h2 id="exp-title">Experience</h2>
+      <div class="entry"><div class="when">May – Aug 2026</div><div><h3>Amazon Web Services</h3><p class="role">Applied Scientist Intern · Amazon Bedrock Guardrails</p><p>I developed <a href="#hilt">HILT</a> to identify when agents start pursuing unsafe goals and teach them to change course while they still can.</p></div></div>
+      <div class="entry"><div class="when">Jun – Aug 2025</div><div><h3>Fluency Security</h3><p class="role">AI Agents Developer</p><p>I built <a href="#cortex">CORTEX</a>, a team of language model agents that investigate security alerts and link each decision to supporting evidence.</p></div></div>
+      <h2 class="education">Education</h2>
+      <div class="entry degree"><div class="when">Expected 2028</div><div><h3>George Mason University</h3><p>Ph.D. in Computer Science · Advised by Ziwei Zhu</p></div></div>
+      <div class="entry degree"><div class="when">2021 – 2023</div><div><h3>University of Virginia</h3><p>M.S. in Computer Science · Advised by Hongning Wang</p></div></div>
+      <div class="entry degree"><div class="when">2016 – 2021</div><div><h3>Xidian University</h3><p>B.S. in Computer Science</p></div></div>
+    </section>
+    <footer>
+      <span>© {{ site.time | date: "%Y" }} Bowen Wei</span>
+      <a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a>
+      <a href="#about">Back to top</a>
+    </footer>
+  </main>
+  <dialog id="citation" aria-labelledby="cite-title">
+    <div class="section-head"><h2 id="cite-title">BibTeX</h2><form method="dialog"><button aria-label="Close citation" class="icon-btn"><svg class="icon"><use href="#close"/></svg></button></form></div>
+    <pre tabindex="0"></pre>
+    <div class="copy-row"><button class="cv" id="copy">Copy citation</button><span aria-live="polite" id="copied"></span></div>
+  </dialog>
+</body>
+</html>

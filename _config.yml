@@ -285,6 +285,8 @@ scholar:
   details_link: Details
 
   query: "@*"
+  sort_by: year
+  order: descending
   group_by: year
   group_order: descending
 
@@ -300,6 +302,12 @@ enable_publication_badges:
 filtered_bibtex_keywords:
   [
     abbr,
+    abbr_note,
+    abbr_note_type,
+    home_id,
+    summary,
+    note_highlight,
+    note_highlight_secondary,
     abstract,
     additional_info,
     altmetric,

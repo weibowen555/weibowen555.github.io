@@ -1,0 +1,12 @@
+<li>
+  <time datetime="{{ include.item.date | date: '%Y-%m' }}">{{ include.item.date | date: '%b %Y' }}</time>
+  <div>
+    {% if include.item.home_text %}
+      {{ include.item.home_text | markdownify | remove: '<p>' | remove: '</p>' }}
+    {% elsif include.item.inline %}
+      {{ include.item.content | remove: '<p>' | remove: '</p>' | remove: '🎉 ' | replace: 'href="/#', 'href="#' }}
+    {% else %}
+      <a href="{{ include.item.url | relative_url }}">{{ include.item.title }}</a>
+    {% endif %}
+  </div>
+</li>
